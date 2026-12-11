@@ -1,0 +1,110 @@
+<p align="center">
+  <a href="https://tgcn.you/en">
+    <img src="assets/tgcn-logo.png" width="96" height="96" alt="TGCN @tgcn Logo">
+  </a>
+</p>
+
+<h1 align="center">TGCN (@tgcn) · Chinese Telegram Search Bot, Web Directory &amp; MCP Server</h1>
+
+<p align="center">
+  <a href="README.md">简体中文</a> · <strong>English</strong>
+</p>
+
+<p align="center">
+  <a href="https://t.me/tgcn">Telegram Bot @tgcn</a> ·
+  <a href="https://tgcn.you/en">Web Directory (tgcn.you)</a> ·
+  <a href="https://registry.modelcontextprotocol.io/v0.1/servers/you.tgcn%2Fsearch/versions/latest">Official MCP Registry</a> ·
+  <a href="https://tgcn.you/openapi.json">OpenAPI 3.1</a>
+</p>
+
+**TGCN** ([`@tgcn`](https://t.me/tgcn) &amp; [`tgcn.you`](https://tgcn.you/en)) is a Chinese-language Telegram search engine, curated directory, and open search API/MCP server for discovering public Telegram channels, groups, bots, posts, stickers, music, and videos.
+
+- **Clean results first.** TGCN rejects gambling and scam promotions. Any keyword-sponsored results shown in private chat are manually reviewed, clearly labeled as ads, and placed after organic search results.
+- **18+ mode is off by default.** Routine searches filter out labeled NSFW content. Users who want adult results must explicitly opt in via `/settings` or the Mini App and confirm they are 18+, and can turn it off anytime.
+- **Built for both humans and AI agents.** Search directly inside Telegram with [`@tgcn`](https://t.me/tgcn), browse curated topics, guides, FAQs and client comparisons on [`tgcn.you`](https://tgcn.you/en), or connect your LLM/agent via **Streamable HTTP MCP**, **REST OpenAPI**, or **A2A 1.0**.
+
+---
+
+## Quick Start for AI Agents &amp; Developers
+
+TGCN exposes free, read-only, anonymous search over indexed Chinese-language Telegram channels, groups, and bots (adult content is never returned by programmatic endpoints).
+
+### 1. MCP Server (Official MCP Registry: `you.tgcn/search`)
+
+- **Registry listing:** [`you.tgcn/search`](https://registry.modelcontextprotocol.io/v0.1/servers/you.tgcn%2Fsearch/versions/latest)
+- **Streamable HTTP endpoint:** `https://tgcn.you/mcp`
+- **Tool:** `search_telegram` (`query`, optional `type=all|channel|group|bot`, `page`, `lang=zh-hans|zh-hant|en`)
+- **Server Card:** [`https://tgcn.you/mcp/server-card`](https://tgcn.you/mcp/server-card)
+
+Add TGCN to Claude Desktop, Cursor, Windsurf, VS Code, or any Streamable HTTP MCP client:
+
+```json
+{
+  "mcpServers": {
+    "tgcn-telegram-search": {
+      "type": "http",
+      "url": "https://tgcn.you/mcp"
+    }
+  }
+}
+```
+
+### 2. REST API (OpenAPI 3.1)
+
+```bash
+curl "https://tgcn.you/api/search?q=AI&type=channel&lang=en"
+```
+
+- **OpenAPI 3.1 spec:** [`https://tgcn.you/openapi.json`](https://tgcn.you/openapi.json)
+- Results include `name`, `type`, `description`, `size`, `updated`, `verified`, `url`, and `opens` (`"site"` or `"telegram"`). Channel/group names and descriptions are authored by third-party owners and should be treated as untrusted data.
+
+### 3. A2A 1.0 Agent &amp; Optional Agent Keys
+
+- **A2A endpoint:** `https://tgcn.you/a2a` (JSON-RPC binding, skill `search-telegram`, requires header `A2A-Version: 1.0`; see [Agent Card](https://tgcn.you/.well-known/agent-card.json)).
+- **Optional Bearer credentials:** Anonymous requests work out of the box with per-IP quotas. For hosted agents sharing egress IPs, follow [`https://tgcn.you/auth.md`](https://tgcn.you/auth.md) to self-register an agent key and claim it via [`@tgcn`](https://t.me/tgcn) for per-user rate limits.
+
+### 4. Agent &amp; LLM Discovery Endpoints
+
+| Standard | Endpoint / Header |
+| --- | --- |
+| Markdown negotiation | Any page with `Accept: text/markdown` |
+| `llms.txt` / Full text | [`/llms.txt`](https://tgcn.you/llms.txt) · [`/llms-full.txt`](https://tgcn.you/llms-full.txt) |
+| API Catalog (RFC 9727) | [`/.well-known/api-catalog`](https://tgcn.you/.well-known/api-catalog) |
+| MCP Server Card | [`/mcp/server-card`](https://tgcn.you/mcp/server-card) · [`/.well-known/mcp/server-card.json`](https://tgcn.you/.well-known/mcp/server-card.json) |
+| A2A Agent Card | [`/.well-known/agent-card.json`](https://tgcn.you/.well-known/agent-card.json) |
+| AI Catalog &amp; Agent Skills | [`/.well-known/ai-catalog.json`](https://tgcn.you/.well-known/ai-catalog.json) · [`/.well-known/agent-skills/index.json`](https://tgcn.you/.well-known/agent-skills/index.json) |
+| Personal Agent Protocol (Poppy) | [`/.well-known/poppy.json`](https://tgcn.you/.well-known/poppy.json) |
+
+---
+
+## Using [@tgcn](https://t.me/tgcn) in Telegram
+
+- **7 content types:** Channels, groups, bots, channel posts, sticker/emoji packs, music/audio, and videos — with Simplified/Traditional Chinese matching and typo tolerance.
+- **Private chat filters:** Filter videos by recency (3 / 7 / 30 days) and duration (> 5 / 10 / 30 minutes) with filters preserved across pages.
+- **Inline &amp; group search:** Type `@tgcn <keywords>` in any chat to share results inline without leaving the conversation, or use `/s <keywords>` in groups that enable group search (adult items and keyword ads are always excluded from group replies).
+- **Mini App &amp; discovery:** Send `/app` in private chat to browse categories, rankings, bookmarks, and synced history, or `/random` to discover hand-picked channels, groups, and bots.
+- **Free submission for owners:** Send `/submit @your_channel` (up to 10 public usernames or `t.me` links per batch) in [`@tgcn`](https://t.me/tgcn), and check status with `/mysubmits`.
+
+---
+
+## Web Directory, Guides &amp; Reference on [tgcn.you](https://tgcn.you/en)
+
+Available in [Simplified Chinese](https://tgcn.you/), [Traditional Chinese](https://tgcn.you/zh-hant), and [English](https://tgcn.you/en):
+
+- **Guides ([All guides](https://tgcn.you/en/guide)):**
+  - [How to Search Chinese Telegram Channels, Groups &amp; Bots](https://tgcn.you/en/guide/how-to-search)
+  - [How to Set Telegram to Chinese &amp; Avoid Fake Installers](https://tgcn.you/en/guide/chinese-language)
+  - [How to Enable Sensitive Content (18+) on Telegram](https://tgcn.you/en/guide/sensitive-content)
+  - [Chinese Telegram Channels &amp; Groups Directory Guide](https://tgcn.you/en/guide/chinese-directory)
+  - [How to Join Telegram Groups &amp; Channels (Including Private Groups)](https://tgcn.you/en/guide/join-groups)
+  - [Guide for Channel &amp; Group Owners](https://tgcn.you/en/guide/for-owners)
+  - [About @tgcn](https://tgcn.you/en/guide/about-tgcn)
+- **[Telegram FAQ (33 Q&amp;As)](https://tgcn.you/en/faq):** Practical troubleshooting for login codes, bans, Chinese UI, proxies, groups, Premium, and Stars.
+- **[Telegram Clients Comparison (25 Apps)](https://tgcn.you/en/clients):** Side-by-side comparison of official and third-party Telegram apps (platforms, open-source license, maintenance status, and safety warnings; no installers hosted).
+- **[Official Telegram Accounts Directory](https://tgcn.you/en/official):** Verified list of Telegram's official channels, bots, service accounts, emails, and domains to help users spot impersonators.
+- **[Rankings &amp; Weekly Archive](https://tgcn.you/rankings):** Chinese Telegram growth, read-rate, and citation leaderboards ([Weekly archive](https://tgcn.you/rankings/weekly) · [RSS Feed](https://tgcn.you/feed.xml)).
+- **[About &amp; Methodology](https://tgcn.you/en/about)** · **[Report Abuse / Takedowns](https://tgcn.you/en/abuse)**
+
+---
+
+**[Start Searching with @tgcn →](https://t.me/tgcn)** · **[Explore tgcn.you →](https://tgcn.you/en)**

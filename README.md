@@ -15,16 +15,17 @@
   <a href="https://tgcn.you">官方网站 tgcn.you</a> ·
   <a href="https://tgcn.you/zh-hant">繁體中文版</a> ·
   <a href="https://tgcn.you/en">English Site</a> ·
-  <a href="https://registry.modelcontextprotocol.io/v0.1/servers/you.tgcn%2Fsearch/versions/latest">Official MCP Registry</a>
+  <a href="https://registry.modelcontextprotocol.io/v0.1/servers/you.tgcn%2Fsearch/versions/latest">Official MCP Registry</a> ·
+  <a href="https://glama.ai/mcp/connectors/you.tgcn/search">Glama MCP</a>
 </p>
 
 在地铁上搜一套猫咪贴纸，或跟同事共享屏幕找一个科技频道，都应该是件轻松的事。
 
 - **先看搜索结果。** TGCN 拒绝博彩、资金盘等黑灰产广告。私聊里如果有关键词广告，只展示经过人工审核、与搜索词相关的推广，放在自然搜索结果之后，每条都标明「广告」。
 - **18+ 模式默认关闭。** 日常搜索会过滤已标记的 **NSFW（成人）内容**。想查看这类结果，需要在私聊 `/settings` 或 Mini App 里主动打开 18+，并确认已满 18 岁。两个入口共用一个开关，随时可以关闭。
-- **Telegram 内外皆可用。** 既可以在 Telegram 里直接向 [**@tgcn**](https://t.me/tgcn) 发词搜索，也可以在 [**tgcn.you**](https://tgcn.you) 网页版按主题浏览目录、查榜单、看教程与客户端对比，或通过 **MCP / REST API / A2A** 接入 AI 助手。
+- **Telegram 内外皆可用。** 既可以在 Telegram 里直接向 [**@tgcn**](https://t.me/tgcn) 发词搜索，也可以在 [**tgcn.you**](https://tgcn.you) 网页版按主题浏览精选目录、查数据榜单、阅读 19 篇原创中文指南与 25 款客户端对比，或通过 **MCP / REST API / A2A** 接入 AI 助手。
 
-**[打开 Telegram 搜索机器人 @tgcn](https://t.me/tgcn)** · **[访问网页版 tgcn.you](https://tgcn.you)**
+**[打开 Telegram 搜索机器人 @tgcn](https://t.me/tgcn)** · **[访问网页版 tgcn.you](https://tgcn.you)** · **[查阅使用指南知识库](https://tgcn.you/guide)**
 
 ---
 
@@ -34,9 +35,9 @@ TGCN 是面向中文用户的 Telegram 搜索引擎，也是可以直接在聊�
 
 | 想找什么 | 在 @tgcn 里试试 | 网页版入口 |
 | --- | --- | --- |
-| Telegram 中文频道 | 发送 `科技频道`，点开感兴趣的频道看简介、规模走势与相似推荐。 | [频道目录](https://tgcn.you/channels) |
-| TG 群组与中文社群 | 发送 `英语学习群`，只看群组结果，按名称和简介挑适合交流的群。 | [群组目录](https://tgcn.you/groups) |
-| 实用机器人 | 搜 `群管理`，切到「机器人」，按月活用户与认证标筛选可靠 Bot。 | [机器人目录](https://tgcn.you/bots) |
+| Telegram 中文频道 | 发送 `科技频道`，点开感兴趣的频道看简介、规模走势与相似推荐。 | [中文频道目录](https://tgcn.you/channels) |
+| TG 群组与中文社群 | 发送 `英语学习群`，只看群组结果，按名称和简介挑适合交流的群。 | [中文群组目录](https://tgcn.you/groups) |
+| 实用机器人 | 搜 `群管理`，切到「机器人」，按月活用户与认证标筛选可靠 Bot。 | [实用机器人目录](https://tgcn.you/bots) |
 | 频道帖子与原文 | 搜 `阳台种菜`，切到「帖子」，按主题翻找内容，点结果回到 Telegram 原文。 | 仅限 [@tgcn](https://t.me/tgcn) |
 | 贴纸包与自定义表情 | 试试 `猫咪表情包` 或 `🐱`，预览喜欢的那一套，点包名在 Telegram 里打开。 | 仅限 [@tgcn](https://t.me/tgcn) |
 | 音乐与音频 | 搜歌名或歌手，切到「音乐」，查看格式、文件大小与来源频道。 | 仅限 [@tgcn](https://t.me/tgcn) |
@@ -52,28 +53,53 @@ TGCN 是面向中文用户的 Telegram 搜索引擎，也是可以直接在聊�
 
 ---
 
-## 网页版官网 [tgcn.you](https://tgcn.you)
+## 网页版官网 [tgcn.you](https://tgcn.you) 与 Telegram 中文知识库
 
-无需打开 Telegram，即可在浏览器里按主题挑选频道、查增长榜单、核对官方账号和查阅使用指南。支持[简体中文](https://tgcn.you/)、[繁體中文](https://tgcn.you/zh-hant)与 [English](https://tgcn.you/en) 三种界面语言。
+无需打开 Telegram，即可在浏览器里按主题挑选高活跃中文频道、查增长榜单、对比客户端安全性、核对官方账号和查阅实用教程。支持[简体中文](https://tgcn.you/)、[繁體中文](https://tgcn.you/zh-hant)与 [English](https://tgcn.you/en) 三种界面语言。
 
-### 发现与数据榜单
+### 发现目录与数据榜单
 
-- **精选目录与站内直搜：** [站内搜索](https://tgcn.you/search) · [中文频道](https://tgcn.you/channels) · [中文群组](https://tgcn.you/groups) · [实用机器人](https://tgcn.you/bots) · [新收录 RSS 订阅](https://tgcn.you/feed.xml)
-- **数据榜单与往期存档：** [Telegram 数据榜单](https://tgcn.you/rankings)（增长最快频道/群组、阅读率最高频道、被推荐最多频道） · [Telegram 周榜存档](https://tgcn.you/rankings/weekly)
+- **分类精选目录：** [中文频道](https://tgcn.you/channels) · [中文群组](https://tgcn.you/groups) · [实用机器人](https://tgcn.you/bots) · [新收录 RSS 订阅](https://tgcn.you/feed.xml)
+- **数据榜单与存档：** [Telegram 数据榜单](https://tgcn.you/rankings)（增长最快频道/群组、阅读率最高频道、被推荐最多频道） · [Telegram 周榜存档](https://tgcn.you/rankings/weekly)
 
-### 实用指南与工具专栏
+### Telegram 中文使用指南（5 大主题 · 19 篇原创）
 
-- **新手与搜索指南（[全部指南](https://tgcn.you/guide)）：**
-  - [Telegram 搜索指南：怎么搜中文频道、群组和机器人](https://tgcn.you/guide/how-to-search)
-  - [Telegram 中文设置与防假中文版](https://tgcn.you/guide/chinese-language)
-  - [Telegram 敏感内容（18+）怎么开启与显示](https://tgcn.you/guide/sensitive-content)
-  - [Telegram 中文频道与群组大全（按主题分类入口）](https://tgcn.you/guide/chinese-directory)
-  - [怎么加入 Telegram 群组和频道（含私有群）](https://tgcn.you/guide/join-groups)
-  - [频道主与群主指南：如何被更多人搜到](https://tgcn.you/guide/for-owners)
-  - [关于 @tgcn：功能、收费与使用说明](https://tgcn.you/guide/about-tgcn)
-- **[Telegram 常见问题（33 问）](https://tgcn.you/faq)：** 验证码收不到、账号被封或双向限制、语言包、代理、Premium 与 Stars 等常见问题的依据式解答。
-- **[Telegram 客户端大全（25 款对比）](https://tgcn.you/clients)：** 横向对比官方客户端与常见第三方客户端的平台支持、开源许可、维护状态与风险提示（本站不提供安装包下载，仅指向各项目官方渠道）。
-- **[Telegram 官方账号大全](https://tgcn.you/official)：** 逐个对照 Telegram 官方页面与认证标的官方频道、机器人、服务号、邮箱与网站核对清单，用于识别假客服与冒充账号。
+完整目录见 [**Telegram 使用指南知识库**](https://tgcn.you/guide)：
+
+#### 入门与搜索
+- [Telegram 新手入门与名词解释：DC 数据中心、群组与频道有什么区别](https://tgcn.you/guide/telegram-basics)
+- [Telegram 搜索指南：怎么搜中文频道、群组和机器人](https://tgcn.you/guide/how-to-search)
+- [怎么加入 Telegram 群组和频道（含私有群、t.me/+ 邀请链接与纯数字群 ID 说明）](https://tgcn.you/guide/join-groups)
+- [Telegram 中文频道和群组推荐：按主题挑高活跃中文资源](https://tgcn.you/guide/chinese-directory)
+- [Telegram 官方限制大全：群人数、文件大小、频道数与会员对照表](https://tgcn.you/guide/telegram-limits)
+- [@tgcn 是什么：功能、收费与使用说明](https://tgcn.you/guide/about-tgcn)
+
+#### 界面与日常技巧
+- [Telegram 中文设置与汉化教程：怎么切中文、辨别假中文版](https://tgcn.you/guide/chinese-language)
+- [在 Telegram 中设置超链接有几种方法？（手机、电脑与频道按钮教程）](https://tgcn.you/guide/hyperlinks)
+- [Telegram 消息排版与电脑版快捷键大全（粗体、引用、剧透与代码）](https://tgcn.you/guide/formatting-and-shortcuts)
+- [Telegram 对话分组（Folder）、归档与分享文件夹怎么用](https://tgcn.you/guide/folders-and-organization)
+
+#### 隐私与账号安全
+- [Telegram 敏感内容解除教程：群组和频道提示「无法显示」怎么办](https://tgcn.you/guide/sensitive-content)
+- [Telegram 隐私设置与防盗号指南：隐藏手机号、两步验证与防骗清单](https://tgcn.you/guide/privacy-and-security)
+- [Telegram 账号风控排查指南：收不到验证码、双向限制与封号申诉](https://tgcn.you/guide/account-recovery)
+
+#### 群组与频道运营
+- [频道主、群主：怎么让更多人在 @tgcn 找到你](https://tgcn.you/guide/for-owners)
+- [Telegram 群组与频道运营指南：话题群、防搬运、评论区与助推](https://tgcn.you/guide/channel-and-group-ops)
+- [Telegram 机器人与 Telegraph 长文玩法：建 Bot、群管与即时浏览](https://tgcn.you/guide/telegraph-and-bots)
+
+#### 会员、星币与生态
+- [Telegram Premium 会员、Stars 星币与礼物系统详解](https://tgcn.you/guide/premium-stars-gifts)
+- [Fragment 匿名号、靓号拍卖与 TON 钱包防骗指南](https://tgcn.you/guide/fragment-and-ton)
+- [Telegram Business 商业账号设置指南：快捷回复、自动问候与客服机器人](https://tgcn.you/guide/telegram-business)
+
+### 工具参考与核验专栏
+
+- **[Telegram 常见问题（33 问）](https://tgcn.you/faq)：** 验证码收不到、账号被封或双向限制、语言包、代理、Premium 与 Stars 等高频问题的依据式解答。
+- **[Telegram 客户端大全（25 款横向对比）](https://tgcn.you/clients)：** 对比官方客户端与主流开源/第三方客户端的平台支持、开源协议、维护状态与风险提示（不托管安装包，仅指向各项目官方渠道），涵盖 [Telegram Desktop](https://tgcn.you/clients/telegram-desktop)、[Telegram X](https://tgcn.you/clients/telegram-x)、[Nekogram](https://tgcn.you/clients/nekogram)、[AyuGram](https://tgcn.you/clients/ayugram)、[Swiftgram](https://tgcn.you/clients/swiftgram)、[Unigram](https://tgcn.you/clients/unigram) 等。
+- **[Telegram 官方账号大全](https://tgcn.you/official)：** 逐个对照 Telegram 官方页面与认证标的官方频道、机器人、服务通知号、邮箱与网站清单，用来快速识别假客服与冒充账号。
 
 ---
 
@@ -81,9 +107,10 @@ TGCN 是面向中文用户的 Telegram 搜索引擎，也是可以直接在聊�
 
 TGCN 为 AI 助手、Agent 框架与脚本提供公开、只读的 Telegram 中文频道/群组/机器人搜索接口，**无需登录即可免费匿名调用**，且默认不含 18+ 内容。
 
-### 1. MCP Server（已收录至 Official MCP Registry）
+### 1. MCP Server（已收录至 Official MCP Registry & Glama）
 
 - **官方注册表条目：** [`you.tgcn/search`](https://registry.modelcontextprotocol.io/v0.1/servers/you.tgcn%2Fsearch/versions/latest)
+- **Glama Connector：** [`glama.ai/mcp/connectors/you.tgcn/search`](https://glama.ai/mcp/connectors/you.tgcn/search)
 - **Streamable HTTP 端点：** `https://tgcn.you/mcp`
 - **暴露工具：** `search_telegram`（参数：`query`、`type=all|channel|group|bot`、`page`、`lang=zh-hans|zh-hant|en`）
 - **Server Card：** [`https://tgcn.you/mcp/server-card`](https://tgcn.you/mcp/server-card)

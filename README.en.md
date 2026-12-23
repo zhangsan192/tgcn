@@ -14,14 +14,15 @@
   <a href="https://t.me/tgcn">Telegram Bot @tgcn</a> ·
   <a href="https://tgcn.you/en">Web Directory (tgcn.you)</a> ·
   <a href="https://registry.modelcontextprotocol.io/v0.1/servers/you.tgcn%2Fsearch/versions/latest">Official MCP Registry</a> ·
+  <a href="https://glama.ai/mcp/connectors/you.tgcn/search">Glama MCP</a> ·
   <a href="https://tgcn.you/openapi.json">OpenAPI 3.1</a>
 </p>
 
-**TGCN** ([`@tgcn`](https://t.me/tgcn) &amp; [`tgcn.you`](https://tgcn.you/en)) is a Chinese-language Telegram search engine, curated directory, and open search API/MCP server for discovering public Telegram channels, groups, bots, posts, stickers, music, and videos.
+**TGCN** ([`@tgcn`](https://t.me/tgcn) &amp; [`tgcn.you`](https://tgcn.you/en)) is a Chinese-language Telegram search engine, curated directory, Telegram knowledge base, and open search API/MCP server for discovering public Telegram channels, groups, bots, posts, stickers, music, and videos.
 
 - **Clean results first.** TGCN rejects gambling and scam promotions. Any keyword-sponsored results shown in private chat are manually reviewed, clearly labeled as ads, and placed after organic search results.
 - **18+ mode is off by default.** Routine searches filter out labeled NSFW content. Users who want adult results must explicitly opt in via `/settings` or the Mini App and confirm they are 18+, and can turn it off anytime.
-- **Built for both humans and AI agents.** Search directly inside Telegram with [`@tgcn`](https://t.me/tgcn), browse curated topics, guides, FAQs and client comparisons on [`tgcn.you`](https://tgcn.you/en), or connect your LLM/agent via **Streamable HTTP MCP**, **REST OpenAPI**, or **A2A 1.0**.
+- **Built for both humans and AI agents.** Search directly inside Telegram with [`@tgcn`](https://t.me/tgcn), browse curated topics, 19 original guides, 33 FAQs, and 25 client comparisons on [`tgcn.you`](https://tgcn.you/en), or connect your LLM/agent via **Streamable HTTP MCP**, **REST OpenAPI**, or **A2A 1.0**.
 
 ---
 
@@ -32,6 +33,7 @@ TGCN exposes free, read-only, anonymous search over indexed Chinese-language Tel
 ### 1. MCP Server (Official MCP Registry: `you.tgcn/search`)
 
 - **Registry listing:** [`you.tgcn/search`](https://registry.modelcontextprotocol.io/v0.1/servers/you.tgcn%2Fsearch/versions/latest)
+- **Glama Connector:** [`glama.ai/mcp/connectors/you.tgcn/search`](https://glama.ai/mcp/connectors/you.tgcn/search)
 - **Streamable HTTP endpoint:** `https://tgcn.you/mcp`
 - **Tool:** `search_telegram` (`query`, optional `type=all|channel|group|bot`, `page`, `lang=zh-hans|zh-hant|en`)
 - **Server Card:** [`https://tgcn.you/mcp/server-card`](https://tgcn.you/mcp/server-card)
@@ -87,22 +89,46 @@ curl "https://tgcn.you/api/search?q=AI&type=channel&lang=en"
 
 ---
 
-## Web Directory, Guides &amp; Reference on [tgcn.you](https://tgcn.you/en)
+## Web Directory, Knowledge Base &amp; Reference on [tgcn.you](https://tgcn.you/en)
 
 Available in [Simplified Chinese](https://tgcn.you/), [Traditional Chinese](https://tgcn.you/zh-hant), and [English](https://tgcn.you/en):
 
-- **Guides ([All guides](https://tgcn.you/en/guide)):**
-  - [How to Search Chinese Telegram Channels, Groups &amp; Bots](https://tgcn.you/en/guide/how-to-search)
-  - [How to Set Telegram to Chinese &amp; Avoid Fake Installers](https://tgcn.you/en/guide/chinese-language)
-  - [How to Enable Sensitive Content (18+) on Telegram](https://tgcn.you/en/guide/sensitive-content)
-  - [Chinese Telegram Channels &amp; Groups Directory Guide](https://tgcn.you/en/guide/chinese-directory)
-  - [How to Join Telegram Groups &amp; Channels (Including Private Groups)](https://tgcn.you/en/guide/join-groups)
-  - [Guide for Channel &amp; Group Owners](https://tgcn.you/en/guide/for-owners)
-  - [About @tgcn](https://tgcn.you/en/guide/about-tgcn)
+- **Curated Directories &amp; Rankings:** [Channels](https://tgcn.you/en/channels) · [Groups](https://tgcn.you/en/groups) · [Bots](https://tgcn.you/en/bots) · [Rankings](https://tgcn.you/rankings) · [Weekly Archive](https://tgcn.you/rankings/weekly) · [RSS Feed](https://tgcn.you/feed.xml)
+
+### Telegram Guides (5 Categories · 19 Original Articles)
+
+Browse the complete index at [**All Telegram Guides**](https://tgcn.you/en/guide):
+
+- **Getting started &amp; search:**
+  - [Telegram beginner guide and glossary: DCs, groups, channels and bots](https://tgcn.you/en/guide/telegram-basics)
+  - [Telegram search: how to find channels, groups and bots](https://tgcn.you/en/guide/how-to-search)
+  - [How to join Telegram groups and channels (including private ones)](https://tgcn.you/en/guide/join-groups)
+  - [Chinese Telegram channels and groups by topic](https://tgcn.you/en/guide/chinese-directory)
+  - [Telegram official limits guide: group size, file cap, channels and Premium](https://tgcn.you/en/guide/telegram-limits)
+  - [What is @tgcn: a Telegram search bot](https://tgcn.you/en/guide/about-tgcn)
+- **Interface &amp; daily tips:**
+  - [How to set Telegram to Chinese and spot fake apps](https://tgcn.you/en/guide/chinese-language)
+  - [How to add hyperlinks in Telegram: 7 methods (Mobile, Desktop &amp; Bots)](https://tgcn.you/en/guide/hyperlinks)
+  - [Telegram text formatting and desktop shortcuts guide](https://tgcn.you/en/guide/formatting-and-shortcuts)
+  - [How to use Telegram Chat Folders, Archive and Shareable Folders](https://tgcn.you/en/guide/folders-and-organization)
+- **Privacy &amp; account safety:**
+  - [Fix Telegram sensitive content &amp; unavailable chats](https://tgcn.you/en/guide/sensitive-content)
+  - [Telegram privacy and security checklist: hide phone number, 2FA and anti-scam](https://tgcn.you/en/guide/privacy-and-security)
+  - [Telegram account troubleshooting: missing login codes, spam limits and bans](https://tgcn.you/en/guide/account-recovery)
+- **Channel &amp; group ops:**
+  - [Channel and group owners: get found on @tgcn](https://tgcn.you/en/guide/for-owners)
+  - [Telegram channel and group ops: Topics, anti-forwarding, comments and Boosts](https://tgcn.you/en/guide/channel-and-group-ops)
+  - [Telegram bots and Telegraph guide: @BotFather, Group Privacy and Instant View](https://tgcn.you/en/guide/telegraph-and-bots)
+- **Premium, Stars &amp; ecosystem:**
+  - [Telegram Premium, Stars and Gifts explained: pricing, features and monetization](https://tgcn.you/en/guide/premium-stars-gifts)
+  - [Fragment usernames, +888 anonymous numbers and TON wallet safety guide](https://tgcn.you/en/guide/fragment-and-ton)
+  - [Telegram Business setup guide: Quick Replies, Greeting Messages and support bots](https://tgcn.you/en/guide/telegram-business)
+
+### Reference Directories
+
 - **[Telegram FAQ (33 Q&amp;As)](https://tgcn.you/en/faq):** Practical troubleshooting for login codes, bans, Chinese UI, proxies, groups, Premium, and Stars.
-- **[Telegram Clients Comparison (25 Apps)](https://tgcn.you/en/clients):** Side-by-side comparison of official and third-party Telegram apps (platforms, open-source license, maintenance status, and safety warnings; no installers hosted).
+- **[Telegram Clients Comparison (25 Apps)](https://tgcn.you/en/clients):** Side-by-side comparison of official and third-party Telegram apps — platforms, open-source licenses, maintenance status, and safety warnings (including [Telegram Desktop](https://tgcn.you/en/clients/telegram-desktop), [Telegram X](https://tgcn.you/en/clients/telegram-x), [Nekogram](https://tgcn.you/en/clients/nekogram), [AyuGram](https://tgcn.you/en/clients/ayugram), [Swiftgram](https://tgcn.you/en/clients/swiftgram), and [Unigram](https://tgcn.you/en/clients/unigram); no installers hosted).
 - **[Official Telegram Accounts Directory](https://tgcn.you/en/official):** Verified list of Telegram's official channels, bots, service accounts, emails, and domains to help users spot impersonators.
-- **[Rankings &amp; Weekly Archive](https://tgcn.you/rankings):** Chinese Telegram growth, read-rate, and citation leaderboards ([Weekly archive](https://tgcn.you/rankings/weekly) · [RSS Feed](https://tgcn.you/feed.xml)).
 - **[About &amp; Methodology](https://tgcn.you/en/about)** · **[Report Abuse / Takedowns](https://tgcn.you/en/abuse)**
 
 ---

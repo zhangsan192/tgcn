@@ -6,6 +6,8 @@
 
 <h1 align="center">TGCN (@tgcn) · Chinese Telegram Search Bot, Web Directory &amp; MCP Server</h1>
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-zhangsan192-tgcn-033de9d7/badge.svg)](https://www.tensorblock.co/mcp/servers/github-zhangsan192-tgcn-033de9d7)
+
 <p align="center">
   <a href="README.md">简体中文</a> · <strong>English</strong>
 </p>

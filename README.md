@@ -6,6 +6,8 @@
 
 <h1 align="center">TGCN 索引 · Telegram 中文搜索机器人与网页目录</h1>
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-zhangsan192-tgcn-033de9d7/badge.svg)](https://www.tensorblock.co/mcp/servers/github-zhangsan192-tgcn-033de9d7)
+
 <p align="center">
   <strong>简体中文</strong> · <a href="README.en.md">English</a>
 </p>
